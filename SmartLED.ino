@@ -41,7 +41,7 @@ void handleRoot() {
 </head>
 <body>
 <div class="panel">
-<h2>💡 LED Controls</h2>
+<h2>💡Smart LED Control</h2>
 <div class="grid" id="led-grid"></div>
 </div>
 <div class="panel">
